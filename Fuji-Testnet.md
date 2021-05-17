@@ -1,0 +1,35 @@
+# Snowball Pool Together
+
+It's working on Avalanche Fuji C-Chain network.
+
+## Wallet
+
+Add Fuji network to your metamask wallet;
+
+[Avalanche Docs](https://docs.avax.network/build/tutorials/smart-contracts/deploy-a-smart-contract-on-avalanche-using-remix-and-metamask)
+
+FUJI Testnet Settings:
+* Network Name: Avalanche FUJI C-Chain
+* New RPC URL: https://api.avax-test.network/ext/bc/C/rpc
+* ChainID: 43113
+* Symbol: AVAX
+* Explorer: https://cchain.explorer.avax-test.network
+
+## Faucet
+
+You can request AVAX to test: [Avalanche Faucet](https://faucet.avax-test.network/)
+
+## Pangolin Exchange
+
+Be sure you have switched to Fuji network on your metamask wallet to use Pangolin Exchange.
+
+[Swap Avax to Snob](https://app.pangolin.exchange/#/swap?outputCurrency=0xf319e2f610462f846d6e93f51cdc862eeff2a554)
+
+[Avax - Snob PGL](https://app.pangolin.exchange/#/add/0xd00ae08403B9bbb9124bB305C09058E32C39A48c/0xf319e2f610462f846d6e93f51cdc862eeff2a554)
+
+## Pool Together
+
+[Pool Together - Prize Pool](http://snowball.pt.188.166.18.209.nip.io/)
+
+
+
