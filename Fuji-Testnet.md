@@ -2,6 +2,8 @@
 
 It's working on Avalanche Fuji C-Chain network.
 
+You can join to the Pool with your Avax-Snob PGL tokens.
+
 ## Wallet
 
 Add Fuji network to your metamask wallet;
