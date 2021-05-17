@@ -4,6 +4,8 @@ It's working on Avalanche Fuji C-Chain network.
 
 You can join to the Pool with your Avax-Snob PGL tokens.
 
+PGL tokens are deposited to Icequeen. Yielded Snobs will be awarded.
+
 ## Wallet
 
 Add Fuji network to your metamask wallet;
