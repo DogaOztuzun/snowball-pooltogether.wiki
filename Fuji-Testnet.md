@@ -37,9 +37,9 @@ You can join to the pool with your AVAX-SNOB PGL tokens.
 
 [Pool Together - Prize Pool](http://snowball.pt.188.166.18.209.nip.io/pools/fuji/0x880cc7a665c89626fb3b7f44e8aec1d30c936d43/home)
 
-Prize Pool: 0x880cc7a665c89626fb3b7f44e8aec1d30c936d43
+Prize Pool: [0x880cc7a665c89626fb3b7f44e8Aec1d30C936d43](https://cchain.explorer.avax-test.network/address/0x880cc7a665c89626fb3b7f44e8Aec1d30C936d43/transactions)
 
-Snowball Custom Yield Source: 0x5E7C38D5dc2F1d664CcBE6123DCb743d87444e48
+Snowball Custom Yield Source: [0x5E7C38D5dc2F1d664CcBE6123DCb743d87444e48](https://cchain.explorer.avax-test.network/address/0x5E7C38D5dc2F1d664CcBE6123DCb743d87444e48/transactions)
 
 
 
