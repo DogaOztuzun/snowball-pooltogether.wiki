@@ -29,6 +29,8 @@ Be sure you have switched to Fuji network on your metamask wallet to use Pangoli
 
 ## Pool Together
 
+You can join to the pool with your AVAX-SNOB PGL tokens.
+
 [Pool Together - Prize Pool](http://snowball.pt.188.166.18.209.nip.io/pools/fuji/0x880cc7a665c89626fb3b7f44e8aec1d30c936d43/home)
 
 
